@@ -40,7 +40,7 @@ For the **winter-only check (December–February)**:
 | Winter months | Dry | Snow/Ice |
 |---|---:|---:|
 | Reported crashes analyzed | 42,640 | 49,643 |
-| Injury-or-death percentage | 25.39%** | 18.77% |
+| Injury-or-death percentage | 25.39% | 18.77% |
 
 The winter difference was 6.62 percentage points, with a 95% bootstrap CI of 6.08–7.16 percentage points. Dry was still higher, but the gap was smaller than in the full-year data.
 

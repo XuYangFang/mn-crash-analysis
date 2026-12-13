@@ -22,6 +22,10 @@ After removing missing or invalid records, 325,259 crashes remained.
 
 Since the exported CSV files do not include a road-surface column, I assigned each group based on the filter used to download the file.
 
+The three original MNCrash ZIP files used in this project are available here:
+https://drive.google.com/drive/folders/1d7K1NU4FvVDcEMYo9Kw2WcC_RnUzqewW?usp=drive_link
+
+
 ## 4. Methods
 
 - **EDA:** I explored and cleaned the data in `MN_Crash_EDA.ipynb`.
